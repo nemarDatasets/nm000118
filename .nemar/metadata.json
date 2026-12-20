@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Nakanishi2015 – SSVEP Nakanishi 2015 dataset",
-  "description": "A 12-class steady-state visual evoked potential (SSVEP) EEG dataset using joint frequency-phase modulation, recorded from 9 healthy participants (the original study reports 10) in a simulated online brain-computer interface experiment. Eight occipital and parieto-occipital channels were recorded at 256 Hz while participants gazed at flickering targets on a 4x3 virtual keypad. The data were originally used to compare canonical correlation analysis (CCA) based methods for SSVEP detection.",
-  "methods_description": "EEG was recorded with a Biosemi ActiveTwo amplifier from 8 channels (PO7, PO3, POz, PO4, PO8, O1, Oz, O2) with CMS/DRL reference. Each of 15 blocks contained 12 trials, one per stimulus frequency from 9.25 to 14.75 Hz. A red square cued the target for 1 s, then all stimuli flickered for 4 s on a 60 Hz LCD monitor. Data were downsampled to 256 Hz and bandpass filtered at 6-80 Hz with zero-phase IIR filtering, and epochs were extracted with a 135 ms delay to allow for visual latency.",
+  "description": "A 12-class SSVEP dataset using joint frequency-phase modulation, recorded with an 8-channel occipital/parieto-occipital EEG montage (Biosemi ActiveTwo, 256 Hz). Nine healthy participants each completed 15 blocks of 12 trials, gazing at flickering targets (9.25-14.75 Hz) on a 4x3 virtual keypad. It was collected to compare canonical correlation analysis based SSVEP detection methods in a simulated online brain-computer interface experiment.",
+  "methods_description": "Participants gazed at one of 12 flickering visual targets on an LCD monitor (60 Hz refresh, 60 cm viewing distance) for 4 s per trial, after a 1 s red-square cue. EEG was recorded with a Biosemi ActiveTwo amplifier at 8 occipital and parieto-occipital sites, then downsampled to 256 Hz and band-pass filtered at 6-80 Hz with zero-phase IIR filtering. Epochs were extracted with a 135 ms latency delay to account for visual system delay.",
   "license": "Unknown",
   "dataset_type": "derivative",
   "authors": {
@@ -20,23 +20,16 @@
       "term": "SSVEP"
     },
     {
-      "term": "steady-state visual evoked potentials"
-    },
-    {
       "term": "brain-computer interface"
     },
     {
       "term": "canonical correlation analysis"
     },
     {
-      "term": "Evoked Potentials, Visual",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
+      "term": "steady-state visual evoked potentials"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "frequency-phase coding"
     }
   ],
   "related_identifiers": [
@@ -97,7 +90,7 @@
     "eeg"
   ],
   "sizes": [
-    "196 MB (20 files)"
+    "212 MB (21 files)"
   ],
   "formats": [
     ".html",
@@ -109,5 +102,5 @@
     ".yaml",
     ".yml"
   ],
-  "source_hash": "010f201250ed26f8f8b19507baa101205be0bfa6f5339fe87d98a5903f706005"
+  "source_hash": "139ba2f132e609d45a50fb6d83d1cd2b79ad8433ec027f9b0bbc111e0924265b"
 }
