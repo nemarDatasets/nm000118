@@ -36,6 +36,8 @@ SSVEP Nakanishi 2015 dataset.
 - **Gender distribution**: male=9, female=1
 - **BCI experience**: not specified
 
+The source study recorded 10 subjects, and its GitHub release (mnakanishi/12JFPM_SSVEP, `data/s1.mat` to `s10.mat`) holds 10 files. This deposit holds 9 (sub-1 to sub-9, from `s1.mat` to `s9.mat`); `s10.mat` is not included. The GitHub release states no licence (see `sourcedata/README.md`, License: Unknown).
+
 ## Experimental Protocol
 
 - **Paradigm**: ssvep
